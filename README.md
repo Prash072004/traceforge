@@ -4,6 +4,8 @@ A source-available, self-hosted observability and distributed systems debugging 
 
 TraceForge helps developers trace requests across microservices, visualize service dependencies, identify performance bottlenecks and investigate application failures.
 
+> TraceForge Community Edition is currently under active development.
+
 ## Planned Features
 
 - Distributed Tracing
